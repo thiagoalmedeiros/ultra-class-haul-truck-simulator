@@ -1,27 +1,7 @@
 # Ultra-Class Haul Truck Simulator
 
-A deterministic 400-ton open-pit haul truck training simulator built on a shared 3D open-pit mine terrain and haul-road network (`mine-map/1`), a fixed-timestep Rust simulation runner (`services/sim`) backed by SQLite, and an Angular/TypeScript Instructor Operating Station (`apps/ios`).
+A deterministic 400-ton open-pit haul truck training simulator built around three core components:
 
-## Run the demo
-
-Needs Rust (`cargo`, `rustc`, `clippy`, `rustfmt`), Node 22, and [Task](https://taskfile.dev).
-
-```sh
-task demo
-```
-
-Then open http://localhost:8080.
-
-## Headless verification
-
-```sh
-task sample
-task sim:demo:headless
-```
-
-## Definition of Done
-
-- Remove any temporary `plans/` directory after completing an implementation.
-- Achieve a green execution of `task dod` (verifies `plans/` is removed, then runs `clean`, `guardrails`, `check`, and `test`).
-
-More in [kb/](kb/index.md).
+- **Mine Terrain & Haul-Road Network (`libs/mine-terrain`)**: Shared 3D open-pit mine terrain and haul-road graph (`mine-map/1`).
+- **Simulation Runner (`services/sim`)**: Fixed-timestep Rust simulation engine backed by SQLite.
+- **Instructor Operating Station (`apps/ios`)**: Angular and TypeScript console for monitoring and controlling training sessions.
