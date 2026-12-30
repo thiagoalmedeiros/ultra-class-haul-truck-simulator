@@ -1,0 +1,39 @@
+.hero {
+  padding: 28px 32px;
+  border-radius: var(--hts-radius-lg);
+  background: var(--hts-hero-gradient);
+  color: var(--hts-on-dark);
+  box-shadow: var(--hts-shadow-md);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--hts-signal);
+}
+
+h2 {
+  margin: 0;
+  font-size: 26px;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  margin: 10px 0 0;
+  max-width: 68ch;
+  line-height: 1.5;
+  color: var(--hts-on-dark-muted);
+}
+
+@media (max-width: 560px) {
+  .hero {
+    padding: 20px;
+    border-radius: var(--hts-radius-md);
+  }
+  h2 {
+    font-size: 22px;
+  }
+}

@@ -1,0 +1,1466 @@
+{
+  "schema": "mine-map/1",
+  "name": "Copper Ridge Open-Pit",
+  "source": "open_pit.mine.xml",
+  "bounds": {
+    "minX": 0.0,
+    "minY": 0.0,
+    "maxX": 2200.0,
+    "maxY": 1800.0,
+    "minZ": 1120.0,
+    "maxZ": 1204.0
+  },
+  "terrain": {
+    "cellSizeM": 150.0,
+    "originX": 0.0,
+    "originY": 0.0,
+    "cols": 16,
+    "rows": 13,
+    "elevationsM": [
+      1200.0,
+      1186.89,
+      1179.1,
+      1174.62,
+      1170.74,
+      1170.42,
+      1175.72,
+      1185.54,
+      1182.49,
+      1173.63,
+      1170.86,
+      1172.92,
+      1177.25,
+      1181.63,
+      1192.41,
+      1198.02,
+      1186.81,
+      1182.6,
+      1183.34,
+      1177.76,
+      1169.71,
+      1168.43,
+      1176.26,
+      1194.58,
+      1187.89,
+      1172.81,
+      1169.05,
+      1172.97,
+      1181.72,
+      1183.08,
+      1184.82,
+      1187.46,
+      1178.6,
+      1181.04,
+      1195.95,
+      1176.93,
+      1165.57,
+      1163.13,
+      1169.6,
+      1192.94,
+      1183.06,
+      1166.59,
+      1164.51,
+      1169.15,
+      1186.24,
+      1184.98,
+      1182.55,
+      1181.8,
+      1174.92,
+      1176.11,
+      1175.44,
+      1162.28,
+      1160.03,
+      1154.5,
+      1155.63,
+      1161.93,
+      1160.04,
+      1155.13,
+      1157.27,
+      1161.41,
+      1171.78,
+      1182.29,
+      1187.93,
+      1183.03,
+      1174.16,
+      1173.98,
+      1175.06,
+      1165.18,
+      1153.54,
+      1141.97,
+      1142.32,
+      1142.57,
+      1142.51,
+      1143.15,
+      1144.89,
+      1159.86,
+      1175.29,
+      1182.73,
+      1196.48,
+      1184.23,
+      1179.77,
+      1179.0,
+      1175.79,
+      1164.03,
+      1149.7,
+      1139.79,
+      1126.07,
+      1130.73,
+      1129.26,
+      1131.43,
+      1143.27,
+      1155.25,
+      1167.56,
+      1177.21,
+      1185.55,
+      1182.9,
+      1189.36,
+      1195.69,
+      1170.72,
+      1159.08,
+      1147.23,
+      1137.56,
+      1122.1,
+      1122.9,
+      1125.23,
+      1128.06,
+      1141.32,
+      1152.7,
+      1166.94,
+      1175.49,
+      1204.0,
+      1185.7,
+      1178.08,
+      1175.19,
+      1171.08,
+      1158.22,
+      1146.69,
+      1139.9,
+      1123.93,
+      1129.82,
+      1128.61,
+      1131.78,
+      1140.92,
+      1151.43,
+      1164.18,
+      1171.31,
+      1180.84,
+      1178.74,
+      1170.6,
+      1168.87,
+      1165.18,
+      1158.37,
+      1152.07,
+      1141.6,
+      1140.19,
+      1141.97,
+      1140.92,
+      1141.08,
+      1143.93,
+      1155.06,
+      1160.04,
+      1165.83,
+      1170.46,
+      1172.18,
+      1169.64,
+      1168.41,
+      1164.62,
+      1159.87,
+      1158.71,
+      1150.14,
+      1147.63,
+      1156.66,
+      1151.79,
+      1147.76,
+      1152.83,
+      1159.67,
+      1160.73,
+      1166.59,
+      1169.51,
+      1170.84,
+      1173.36,
+      1174.75,
+      1175.33,
+      1162.28,
+      1157.64,
+      1153.35,
+      1151.03,
+      1151.87,
+      1151.46,
+      1151.55,
+      1154.89,
+      1159.08,
+      1165.62,
+      1177.87,
+      1173.98,
+      1174.09,
+      1184.34,
+      1177.59,
+      1174.14,
+      1164.77,
+      1158.85,
+      1155.26,
+      1153.15,
+      1152.48,
+      1152.64,
+      1153.81,
+      1156.47,
+      1160.63,
+      1167.96,
+      1176.05,
+      1180.1,
+      1184.63,
+      1200.0,
+      1184.03,
+      1171.61,
+      1164.83,
+      1160.02,
+      1156.88,
+      1155.02,
+      1154.26,
+      1154.46,
+      1155.64,
+      1157.96,
+      1161.64,
+      1167.12,
+      1174.85,
+      1191.13,
+      1197.84
+    ],
+    "minElevationM": 1122.1,
+    "maxElevationM": 1204.0,
+    "maxSlopePct": 20.67
+  },
+  "nodes": [
+    {
+      "id": "bench1_east_mid",
+      "x": 1880.0,
+      "y": 560.0,
+      "z": 1184.0,
+      "intersection": true,
+      "switchback": false,
+      "shovelBay": false,
+      "crusherPocket": false,
+      "rightOfWay": "yield_to_loaded"
+    },
+    {
+      "id": "bench1_west_top",
+      "x": 320.0,
+      "y": 680.0,
+      "z": 1180.0,
+      "intersection": false,
+      "switchback": false,
+      "shovelBay": false,
+      "crusherPocket": false,
+      "rightOfWay": "yield_to_loaded"
+    },
+    {
+      "id": "bench2_south_east",
+      "x": 1640.0,
+      "y": 1320.0,
+      "z": 1160.0,
+      "intersection": true,
+      "switchback": false,
+      "shovelBay": false,
+      "crusherPocket": false,
+      "rightOfWay": "haul_priority"
+    },
+    {
+      "id": "bench2_south_mid",
+      "x": 1100.0,
+      "y": 1340.0,
+      "z": 1160.0,
+      "intersection": false,
+      "switchback": false,
+      "shovelBay": false,
+      "crusherPocket": false,
+      "rightOfWay": "yield_to_loaded"
+    },
+    {
+      "id": "bench2_south_west",
+      "x": 560.0,
+      "y": 1320.0,
+      "z": 1160.0,
+      "intersection": true,
+      "switchback": false,
+      "shovelBay": false,
+      "crusherPocket": false,
+      "rightOfWay": "haul_priority"
+    },
+    {
+      "id": "bench3_east",
+      "x": 1460.0,
+      "y": 1020.0,
+      "z": 1140.0,
+      "intersection": false,
+      "switchback": false,
+      "shovelBay": false,
+      "crusherPocket": false,
+      "rightOfWay": "haul_priority"
+    },
+    {
+      "id": "bench3_west",
+      "x": 740.0,
+      "y": 1020.0,
+      "z": 1140.0,
+      "intersection": false,
+      "switchback": false,
+      "shovelBay": false,
+      "crusherPocket": false,
+      "rightOfWay": "haul_priority"
+    },
+    {
+      "id": "crusher_north",
+      "x": 1100.0,
+      "y": 120.0,
+      "z": 1200.0,
+      "intersection": false,
+      "switchback": false,
+      "shovelBay": false,
+      "crusherPocket": true,
+      "rightOfWay": "bay_entry"
+    },
+    {
+      "id": "floor_jct_center",
+      "x": 1100.0,
+      "y": 920.0,
+      "z": 1120.0,
+      "intersection": true,
+      "switchback": false,
+      "shovelBay": false,
+      "crusherPocket": false,
+      "rightOfWay": "four_way_stop"
+    },
+    {
+      "id": "rim_east_corner",
+      "x": 1880.0,
+      "y": 280.0,
+      "z": 1200.0,
+      "intersection": false,
+      "switchback": false,
+      "shovelBay": false,
+      "crusherPocket": false,
+      "rightOfWay": "haul_priority"
+    },
+    {
+      "id": "rim_jct_north",
+      "x": 1100.0,
+      "y": 280.0,
+      "z": 1200.0,
+      "intersection": true,
+      "switchback": false,
+      "shovelBay": false,
+      "crusherPocket": false,
+      "rightOfWay": "haul_priority"
+    },
+    {
+      "id": "rim_west_corner",
+      "x": 320.0,
+      "y": 280.0,
+      "z": 1200.0,
+      "intersection": false,
+      "switchback": false,
+      "shovelBay": false,
+      "crusherPocket": false,
+      "rightOfWay": "haul_priority"
+    },
+    {
+      "id": "shovel_bay_east",
+      "x": 1280.0,
+      "y": 880.0,
+      "z": 1120.0,
+      "intersection": false,
+      "switchback": false,
+      "shovelBay": true,
+      "crusherPocket": false,
+      "rightOfWay": "bay_entry"
+    },
+    {
+      "id": "shovel_bay_west",
+      "x": 920.0,
+      "y": 880.0,
+      "z": 1120.0,
+      "intersection": false,
+      "switchback": false,
+      "shovelBay": true,
+      "crusherPocket": false,
+      "rightOfWay": "bay_entry"
+    },
+    {
+      "id": "switchback_east",
+      "x": 1880.0,
+      "y": 960.0,
+      "z": 1172.0,
+      "intersection": false,
+      "switchback": true,
+      "shovelBay": false,
+      "crusherPocket": false,
+      "rightOfWay": "yield_to_loaded"
+    },
+    {
+      "id": "switchback_west",
+      "x": 260.0,
+      "y": 1060.0,
+      "z": 1172.0,
+      "intersection": false,
+      "switchback": true,
+      "shovelBay": false,
+      "crusherPocket": false,
+      "rightOfWay": "yield_to_loaded"
+    },
+    {
+      "id": "waste_dump_east",
+      "x": 2080.0,
+      "y": 560.0,
+      "z": 1200.0,
+      "intersection": false,
+      "switchback": false,
+      "shovelBay": false,
+      "crusherPocket": true,
+      "rightOfWay": "bay_entry"
+    }
+  ],
+  "edges": [
+    {
+      "id": "s101:0",
+      "segmentId": "101",
+      "layer": "dump_pocket",
+      "from": "rim_jct_north",
+      "to": "crusher_north",
+      "nodes": [
+        "rim_jct_north",
+        "crusher_north"
+      ],
+      "shape": [
+        [
+          1100.0,
+          280.0,
+          1200.0
+        ],
+        [
+          1100.0,
+          120.0,
+          1200.0
+        ]
+      ],
+      "lengthM": 160.0,
+      "gradePct": 0.0,
+      "bermHeightM": 2.6,
+      "name": "Primary Crusher Pocket",
+      "road": {
+        "lanes": 2,
+        "widthM": 52.0,
+        "speedLimitKmh": 15.0,
+        "superelevationPct": 0.0,
+        "rightOfWay": "bay_entry",
+        "benchLevel": 0
+      }
+    },
+    {
+      "id": "s102:bench_road:0",
+      "segmentId": "102",
+      "layer": "bench_road",
+      "from": "rim_jct_north",
+      "to": "rim_west_corner",
+      "nodes": [
+        "rim_jct_north",
+        "rim_west_corner"
+      ],
+      "shape": [
+        [
+          1100.0,
+          280.0,
+          1200.0
+        ],
+        [
+          320.0,
+          280.0,
+          1200.0
+        ]
+      ],
+      "lengthM": 780.0,
+      "gradePct": 0.0,
+      "bermHeightM": 2.2,
+      "name": "North Rim Haul Road West",
+      "road": {
+        "lanes": 2,
+        "widthM": 34.0,
+        "speedLimitKmh": 50.0,
+        "superelevationPct": 0.0,
+        "rightOfWay": "yield_to_loaded",
+        "benchLevel": 0
+      }
+    },
+    {
+      "id": "s102:safety_berm:0",
+      "segmentId": "102",
+      "layer": "safety_berm",
+      "from": "rim_jct_north",
+      "to": "rim_west_corner",
+      "nodes": [
+        "rim_jct_north",
+        "rim_west_corner"
+      ],
+      "shape": [
+        [
+          1100.0,
+          280.0,
+          1200.0
+        ],
+        [
+          320.0,
+          280.0,
+          1200.0
+        ]
+      ],
+      "lengthM": 780.0,
+      "gradePct": 0.0,
+      "bermHeightM": 2.2,
+      "name": "North Rim Haul Road West",
+      "road": null
+    },
+    {
+      "id": "s103:bench_road:0",
+      "segmentId": "103",
+      "layer": "bench_road",
+      "from": "rim_jct_north",
+      "to": "rim_east_corner",
+      "nodes": [
+        "rim_jct_north",
+        "rim_east_corner"
+      ],
+      "shape": [
+        [
+          1100.0,
+          280.0,
+          1200.0
+        ],
+        [
+          1880.0,
+          280.0,
+          1200.0
+        ]
+      ],
+      "lengthM": 780.0,
+      "gradePct": 0.0,
+      "bermHeightM": 2.2,
+      "name": "North Rim Haul Road East",
+      "road": {
+        "lanes": 2,
+        "widthM": 34.0,
+        "speedLimitKmh": 50.0,
+        "superelevationPct": 0.0,
+        "rightOfWay": "yield_to_loaded",
+        "benchLevel": 0
+      }
+    },
+    {
+      "id": "s103:safety_berm:0",
+      "segmentId": "103",
+      "layer": "safety_berm",
+      "from": "rim_jct_north",
+      "to": "rim_east_corner",
+      "nodes": [
+        "rim_jct_north",
+        "rim_east_corner"
+      ],
+      "shape": [
+        [
+          1100.0,
+          280.0,
+          1200.0
+        ],
+        [
+          1880.0,
+          280.0,
+          1200.0
+        ]
+      ],
+      "lengthM": 780.0,
+      "gradePct": 0.0,
+      "bermHeightM": 2.2,
+      "name": "North Rim Haul Road East",
+      "road": null
+    },
+    {
+      "id": "s104:haul_ramp:0",
+      "segmentId": "104",
+      "layer": "haul_ramp",
+      "from": "rim_west_corner",
+      "to": "bench1_west_top",
+      "nodes": [
+        "rim_west_corner",
+        "bench1_west_top"
+      ],
+      "shape": [
+        [
+          320.0,
+          280.0,
+          1200.0
+        ],
+        [
+          320.0,
+          680.0,
+          1180.0
+        ]
+      ],
+      "lengthM": 400.5,
+      "gradePct": -5.0,
+      "bermHeightM": 2.4,
+      "name": "West Wall Main Ramp Upper",
+      "road": {
+        "lanes": 2,
+        "widthM": 36.0,
+        "speedLimitKmh": 38.0,
+        "superelevationPct": 3.0,
+        "rightOfWay": "haul_priority",
+        "benchLevel": 1
+      }
+    },
+    {
+      "id": "s104:safety_berm:0",
+      "segmentId": "104",
+      "layer": "safety_berm",
+      "from": "rim_west_corner",
+      "to": "bench1_west_top",
+      "nodes": [
+        "rim_west_corner",
+        "bench1_west_top"
+      ],
+      "shape": [
+        [
+          320.0,
+          280.0,
+          1200.0
+        ],
+        [
+          320.0,
+          680.0,
+          1180.0
+        ]
+      ],
+      "lengthM": 400.5,
+      "gradePct": -5.0,
+      "bermHeightM": 2.4,
+      "name": "West Wall Main Ramp Upper",
+      "road": null
+    },
+    {
+      "id": "s105:switchback:0",
+      "segmentId": "105",
+      "layer": "switchback",
+      "from": "bench1_west_top",
+      "to": "switchback_west",
+      "nodes": [
+        "bench1_west_top",
+        "switchback_west"
+      ],
+      "shape": [
+        [
+          320.0,
+          680.0,
+          1180.0
+        ],
+        [
+          260.0,
+          1060.0,
+          1172.0
+        ]
+      ],
+      "lengthM": 384.79,
+      "gradePct": -2.08,
+      "bermHeightM": 2.5,
+      "name": "West Wall Switchback",
+      "road": {
+        "lanes": 2,
+        "widthM": 44.0,
+        "speedLimitKmh": 20.0,
+        "superelevationPct": 4.0,
+        "rightOfWay": "yield_to_loaded",
+        "benchLevel": 2
+      }
+    },
+    {
+      "id": "s105:switchback:1",
+      "segmentId": "105",
+      "layer": "switchback",
+      "from": "switchback_west",
+      "to": "bench2_south_west",
+      "nodes": [
+        "switchback_west",
+        "bench2_south_west"
+      ],
+      "shape": [
+        [
+          260.0,
+          1060.0,
+          1172.0
+        ],
+        [
+          560.0,
+          1320.0,
+          1160.0
+        ]
+      ],
+      "lengthM": 397.17,
+      "gradePct": -3.02,
+      "bermHeightM": 2.5,
+      "name": "West Wall Switchback",
+      "road": {
+        "lanes": 2,
+        "widthM": 44.0,
+        "speedLimitKmh": 20.0,
+        "superelevationPct": 4.0,
+        "rightOfWay": "yield_to_loaded",
+        "benchLevel": 2
+      }
+    },
+    {
+      "id": "s105:safety_berm:0",
+      "segmentId": "105",
+      "layer": "safety_berm",
+      "from": "bench1_west_top",
+      "to": "switchback_west",
+      "nodes": [
+        "bench1_west_top",
+        "switchback_west"
+      ],
+      "shape": [
+        [
+          320.0,
+          680.0,
+          1180.0
+        ],
+        [
+          260.0,
+          1060.0,
+          1172.0
+        ]
+      ],
+      "lengthM": 384.79,
+      "gradePct": -2.08,
+      "bermHeightM": 2.5,
+      "name": "West Wall Switchback",
+      "road": null
+    },
+    {
+      "id": "s105:safety_berm:1",
+      "segmentId": "105",
+      "layer": "safety_berm",
+      "from": "switchback_west",
+      "to": "bench2_south_west",
+      "nodes": [
+        "switchback_west",
+        "bench2_south_west"
+      ],
+      "shape": [
+        [
+          260.0,
+          1060.0,
+          1172.0
+        ],
+        [
+          560.0,
+          1320.0,
+          1160.0
+        ]
+      ],
+      "lengthM": 397.17,
+      "gradePct": -3.02,
+      "bermHeightM": 2.5,
+      "name": "West Wall Switchback",
+      "road": null
+    },
+    {
+      "id": "s106:bench_road:0",
+      "segmentId": "106",
+      "layer": "bench_road",
+      "from": "bench2_south_west",
+      "to": "bench2_south_mid",
+      "nodes": [
+        "bench2_south_west",
+        "bench2_south_mid"
+      ],
+      "shape": [
+        [
+          560.0,
+          1320.0,
+          1160.0
+        ],
+        [
+          1100.0,
+          1340.0,
+          1160.0
+        ]
+      ],
+      "lengthM": 540.37,
+      "gradePct": 0.0,
+      "bermHeightM": 2.2,
+      "name": "South Bench 1160 Haul Corridor",
+      "road": {
+        "lanes": 2,
+        "widthM": 32.0,
+        "speedLimitKmh": 45.0,
+        "superelevationPct": 0.0,
+        "rightOfWay": "yield_to_loaded",
+        "benchLevel": 2
+      }
+    },
+    {
+      "id": "s106:bench_road:1",
+      "segmentId": "106",
+      "layer": "bench_road",
+      "from": "bench2_south_mid",
+      "to": "bench2_south_east",
+      "nodes": [
+        "bench2_south_mid",
+        "bench2_south_east"
+      ],
+      "shape": [
+        [
+          1100.0,
+          1340.0,
+          1160.0
+        ],
+        [
+          1640.0,
+          1320.0,
+          1160.0
+        ]
+      ],
+      "lengthM": 540.37,
+      "gradePct": 0.0,
+      "bermHeightM": 2.2,
+      "name": "South Bench 1160 Haul Corridor",
+      "road": {
+        "lanes": 2,
+        "widthM": 32.0,
+        "speedLimitKmh": 45.0,
+        "superelevationPct": 0.0,
+        "rightOfWay": "yield_to_loaded",
+        "benchLevel": 2
+      }
+    },
+    {
+      "id": "s106:safety_berm:0",
+      "segmentId": "106",
+      "layer": "safety_berm",
+      "from": "bench2_south_west",
+      "to": "bench2_south_mid",
+      "nodes": [
+        "bench2_south_west",
+        "bench2_south_mid"
+      ],
+      "shape": [
+        [
+          560.0,
+          1320.0,
+          1160.0
+        ],
+        [
+          1100.0,
+          1340.0,
+          1160.0
+        ]
+      ],
+      "lengthM": 540.37,
+      "gradePct": 0.0,
+      "bermHeightM": 2.2,
+      "name": "South Bench 1160 Haul Corridor",
+      "road": null
+    },
+    {
+      "id": "s106:safety_berm:1",
+      "segmentId": "106",
+      "layer": "safety_berm",
+      "from": "bench2_south_mid",
+      "to": "bench2_south_east",
+      "nodes": [
+        "bench2_south_mid",
+        "bench2_south_east"
+      ],
+      "shape": [
+        [
+          1100.0,
+          1340.0,
+          1160.0
+        ],
+        [
+          1640.0,
+          1320.0,
+          1160.0
+        ]
+      ],
+      "lengthM": 540.37,
+      "gradePct": 0.0,
+      "bermHeightM": 2.2,
+      "name": "South Bench 1160 Haul Corridor",
+      "road": null
+    },
+    {
+      "id": "s107:switchback:0",
+      "segmentId": "107",
+      "layer": "switchback",
+      "from": "bench2_south_east",
+      "to": "switchback_east",
+      "nodes": [
+        "bench2_south_east",
+        "switchback_east"
+      ],
+      "shape": [
+        [
+          1640.0,
+          1320.0,
+          1160.0
+        ],
+        [
+          1880.0,
+          960.0,
+          1172.0
+        ]
+      ],
+      "lengthM": 432.83,
+      "gradePct": 2.77,
+      "bermHeightM": 2.5,
+      "name": "East Wall Switchback",
+      "road": {
+        "lanes": 2,
+        "widthM": 44.0,
+        "speedLimitKmh": 20.0,
+        "superelevationPct": 4.0,
+        "rightOfWay": "yield_to_loaded",
+        "benchLevel": 1
+      }
+    },
+    {
+      "id": "s107:switchback:1",
+      "segmentId": "107",
+      "layer": "switchback",
+      "from": "switchback_east",
+      "to": "bench1_east_mid",
+      "nodes": [
+        "switchback_east",
+        "bench1_east_mid"
+      ],
+      "shape": [
+        [
+          1880.0,
+          960.0,
+          1172.0
+        ],
+        [
+          1880.0,
+          560.0,
+          1184.0
+        ]
+      ],
+      "lengthM": 400.18,
+      "gradePct": 3.0,
+      "bermHeightM": 2.5,
+      "name": "East Wall Switchback",
+      "road": {
+        "lanes": 2,
+        "widthM": 44.0,
+        "speedLimitKmh": 20.0,
+        "superelevationPct": 4.0,
+        "rightOfWay": "yield_to_loaded",
+        "benchLevel": 1
+      }
+    },
+    {
+      "id": "s107:safety_berm:0",
+      "segmentId": "107",
+      "layer": "safety_berm",
+      "from": "bench2_south_east",
+      "to": "switchback_east",
+      "nodes": [
+        "bench2_south_east",
+        "switchback_east"
+      ],
+      "shape": [
+        [
+          1640.0,
+          1320.0,
+          1160.0
+        ],
+        [
+          1880.0,
+          960.0,
+          1172.0
+        ]
+      ],
+      "lengthM": 432.83,
+      "gradePct": 2.77,
+      "bermHeightM": 2.5,
+      "name": "East Wall Switchback",
+      "road": null
+    },
+    {
+      "id": "s107:safety_berm:1",
+      "segmentId": "107",
+      "layer": "safety_berm",
+      "from": "switchback_east",
+      "to": "bench1_east_mid",
+      "nodes": [
+        "switchback_east",
+        "bench1_east_mid"
+      ],
+      "shape": [
+        [
+          1880.0,
+          960.0,
+          1172.0
+        ],
+        [
+          1880.0,
+          560.0,
+          1184.0
+        ]
+      ],
+      "lengthM": 400.18,
+      "gradePct": 3.0,
+      "bermHeightM": 2.5,
+      "name": "East Wall Switchback",
+      "road": null
+    },
+    {
+      "id": "s108:haul_ramp:0",
+      "segmentId": "108",
+      "layer": "haul_ramp",
+      "from": "bench1_east_mid",
+      "to": "rim_east_corner",
+      "nodes": [
+        "bench1_east_mid",
+        "rim_east_corner"
+      ],
+      "shape": [
+        [
+          1880.0,
+          560.0,
+          1184.0
+        ],
+        [
+          1880.0,
+          280.0,
+          1200.0
+        ]
+      ],
+      "lengthM": 280.46,
+      "gradePct": 5.71,
+      "bermHeightM": 2.4,
+      "name": "East Wall Return Ramp Upper",
+      "road": {
+        "lanes": 2,
+        "widthM": 36.0,
+        "speedLimitKmh": 38.0,
+        "superelevationPct": 3.0,
+        "rightOfWay": "haul_priority",
+        "benchLevel": 0
+      }
+    },
+    {
+      "id": "s108:safety_berm:0",
+      "segmentId": "108",
+      "layer": "safety_berm",
+      "from": "bench1_east_mid",
+      "to": "rim_east_corner",
+      "nodes": [
+        "bench1_east_mid",
+        "rim_east_corner"
+      ],
+      "shape": [
+        [
+          1880.0,
+          560.0,
+          1184.0
+        ],
+        [
+          1880.0,
+          280.0,
+          1200.0
+        ]
+      ],
+      "lengthM": 280.46,
+      "gradePct": 5.71,
+      "bermHeightM": 2.4,
+      "name": "East Wall Return Ramp Upper",
+      "road": null
+    },
+    {
+      "id": "s109:0",
+      "segmentId": "109",
+      "layer": "dump_pocket",
+      "from": "bench1_east_mid",
+      "to": "waste_dump_east",
+      "nodes": [
+        "bench1_east_mid",
+        "waste_dump_east"
+      ],
+      "shape": [
+        [
+          1880.0,
+          560.0,
+          1184.0
+        ],
+        [
+          2080.0,
+          560.0,
+          1200.0
+        ]
+      ],
+      "lengthM": 200.64,
+      "gradePct": 8.0,
+      "bermHeightM": 2.6,
+      "name": "East Waste Dump Approach",
+      "road": {
+        "lanes": 2,
+        "widthM": 46.0,
+        "speedLimitKmh": 18.0,
+        "superelevationPct": 0.0,
+        "rightOfWay": "bay_entry",
+        "benchLevel": 0
+      }
+    },
+    {
+      "id": "s110:haul_ramp:0",
+      "segmentId": "110",
+      "layer": "haul_ramp",
+      "from": "bench2_south_west",
+      "to": "bench3_west",
+      "nodes": [
+        "bench2_south_west",
+        "bench3_west"
+      ],
+      "shape": [
+        [
+          560.0,
+          1320.0,
+          1160.0
+        ],
+        [
+          740.0,
+          1020.0,
+          1140.0
+        ]
+      ],
+      "lengthM": 350.43,
+      "gradePct": -5.72,
+      "bermHeightM": 2.3,
+      "name": "Lower Pit West Ramp",
+      "road": {
+        "lanes": 2,
+        "widthM": 34.0,
+        "speedLimitKmh": 32.0,
+        "superelevationPct": 0.0,
+        "rightOfWay": "haul_priority",
+        "benchLevel": 3
+      }
+    },
+    {
+      "id": "s110:haul_ramp:1",
+      "segmentId": "110",
+      "layer": "haul_ramp",
+      "from": "bench3_west",
+      "to": "floor_jct_center",
+      "nodes": [
+        "bench3_west",
+        "floor_jct_center"
+      ],
+      "shape": [
+        [
+          740.0,
+          1020.0,
+          1140.0
+        ],
+        [
+          1100.0,
+          920.0,
+          1120.0
+        ]
+      ],
+      "lengthM": 374.17,
+      "gradePct": -5.35,
+      "bermHeightM": 2.3,
+      "name": "Lower Pit West Ramp",
+      "road": {
+        "lanes": 2,
+        "widthM": 34.0,
+        "speedLimitKmh": 32.0,
+        "superelevationPct": 0.0,
+        "rightOfWay": "haul_priority",
+        "benchLevel": 3
+      }
+    },
+    {
+      "id": "s110:safety_berm:0",
+      "segmentId": "110",
+      "layer": "safety_berm",
+      "from": "bench2_south_west",
+      "to": "bench3_west",
+      "nodes": [
+        "bench2_south_west",
+        "bench3_west"
+      ],
+      "shape": [
+        [
+          560.0,
+          1320.0,
+          1160.0
+        ],
+        [
+          740.0,
+          1020.0,
+          1140.0
+        ]
+      ],
+      "lengthM": 350.43,
+      "gradePct": -5.72,
+      "bermHeightM": 2.3,
+      "name": "Lower Pit West Ramp",
+      "road": null
+    },
+    {
+      "id": "s110:safety_berm:1",
+      "segmentId": "110",
+      "layer": "safety_berm",
+      "from": "bench3_west",
+      "to": "floor_jct_center",
+      "nodes": [
+        "bench3_west",
+        "floor_jct_center"
+      ],
+      "shape": [
+        [
+          740.0,
+          1020.0,
+          1140.0
+        ],
+        [
+          1100.0,
+          920.0,
+          1120.0
+        ]
+      ],
+      "lengthM": 374.17,
+      "gradePct": -5.35,
+      "bermHeightM": 2.3,
+      "name": "Lower Pit West Ramp",
+      "road": null
+    },
+    {
+      "id": "s111:haul_ramp:0",
+      "segmentId": "111",
+      "layer": "haul_ramp",
+      "from": "bench2_south_east",
+      "to": "bench3_east",
+      "nodes": [
+        "bench2_south_east",
+        "bench3_east"
+      ],
+      "shape": [
+        [
+          1640.0,
+          1320.0,
+          1160.0
+        ],
+        [
+          1460.0,
+          1020.0,
+          1140.0
+        ]
+      ],
+      "lengthM": 350.43,
+      "gradePct": -5.72,
+      "bermHeightM": 2.3,
+      "name": "Lower Pit East Ramp",
+      "road": {
+        "lanes": 2,
+        "widthM": 34.0,
+        "speedLimitKmh": 32.0,
+        "superelevationPct": 0.0,
+        "rightOfWay": "haul_priority",
+        "benchLevel": 3
+      }
+    },
+    {
+      "id": "s111:haul_ramp:1",
+      "segmentId": "111",
+      "layer": "haul_ramp",
+      "from": "bench3_east",
+      "to": "floor_jct_center",
+      "nodes": [
+        "bench3_east",
+        "floor_jct_center"
+      ],
+      "shape": [
+        [
+          1460.0,
+          1020.0,
+          1140.0
+        ],
+        [
+          1100.0,
+          920.0,
+          1120.0
+        ]
+      ],
+      "lengthM": 374.17,
+      "gradePct": -5.35,
+      "bermHeightM": 2.3,
+      "name": "Lower Pit East Ramp",
+      "road": {
+        "lanes": 2,
+        "widthM": 34.0,
+        "speedLimitKmh": 32.0,
+        "superelevationPct": 0.0,
+        "rightOfWay": "haul_priority",
+        "benchLevel": 3
+      }
+    },
+    {
+      "id": "s111:safety_berm:0",
+      "segmentId": "111",
+      "layer": "safety_berm",
+      "from": "bench2_south_east",
+      "to": "bench3_east",
+      "nodes": [
+        "bench2_south_east",
+        "bench3_east"
+      ],
+      "shape": [
+        [
+          1640.0,
+          1320.0,
+          1160.0
+        ],
+        [
+          1460.0,
+          1020.0,
+          1140.0
+        ]
+      ],
+      "lengthM": 350.43,
+      "gradePct": -5.72,
+      "bermHeightM": 2.3,
+      "name": "Lower Pit East Ramp",
+      "road": null
+    },
+    {
+      "id": "s111:safety_berm:1",
+      "segmentId": "111",
+      "layer": "safety_berm",
+      "from": "bench3_east",
+      "to": "floor_jct_center",
+      "nodes": [
+        "bench3_east",
+        "floor_jct_center"
+      ],
+      "shape": [
+        [
+          1460.0,
+          1020.0,
+          1140.0
+        ],
+        [
+          1100.0,
+          920.0,
+          1120.0
+        ]
+      ],
+      "lengthM": 374.17,
+      "gradePct": -5.35,
+      "bermHeightM": 2.3,
+      "name": "Lower Pit East Ramp",
+      "road": null
+    },
+    {
+      "id": "s112:0",
+      "segmentId": "112",
+      "layer": "loading_bay",
+      "from": "floor_jct_center",
+      "to": "shovel_bay_west",
+      "nodes": [
+        "floor_jct_center",
+        "shovel_bay_west"
+      ],
+      "shape": [
+        [
+          1100.0,
+          920.0,
+          1120.0
+        ],
+        [
+          920.0,
+          880.0,
+          1120.0
+        ]
+      ],
+      "lengthM": 184.39,
+      "gradePct": 0.0,
+      "bermHeightM": 2.4,
+      "name": "West Shovel Loading Bay",
+      "road": {
+        "lanes": 2,
+        "widthM": 50.0,
+        "speedLimitKmh": 15.0,
+        "superelevationPct": 0.0,
+        "rightOfWay": "bay_entry",
+        "benchLevel": 4
+      }
+    },
+    {
+      "id": "s113:0",
+      "segmentId": "113",
+      "layer": "loading_bay",
+      "from": "floor_jct_center",
+      "to": "shovel_bay_east",
+      "nodes": [
+        "floor_jct_center",
+        "shovel_bay_east"
+      ],
+      "shape": [
+        [
+          1100.0,
+          920.0,
+          1120.0
+        ],
+        [
+          1280.0,
+          880.0,
+          1120.0
+        ]
+      ],
+      "lengthM": 184.39,
+      "gradePct": 0.0,
+      "bermHeightM": 2.4,
+      "name": "East Shovel Loading Bay",
+      "road": {
+        "lanes": 2,
+        "widthM": 50.0,
+        "speedLimitKmh": 15.0,
+        "superelevationPct": 0.0,
+        "rightOfWay": "bay_entry",
+        "benchLevel": 4
+      }
+    }
+  ],
+  "stats": {
+    "nodes": 17,
+    "edges": 32,
+    "intersections": 5,
+    "switchbacks": 2,
+    "loadingBays": 2,
+    "dumpPockets": 2,
+    "maxGradePct": 8.0,
+    "minElevationM": 1120.0,
+    "maxElevationM": 1204.0,
+    "edgesByLayer": {
+      "haul_ramp": 6,
+      "bench_road": 4,
+      "switchback": 4,
+      "safety_berm": 14,
+      "loading_bay": 2,
+      "dump_pocket": 2
+    }
+  },
+  "warnings": []
+}

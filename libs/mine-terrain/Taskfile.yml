@@ -1,0 +1,71 @@
+version: '3'
+
+vars:
+  FIXTURE: fixtures/open_pit.mine.xml
+  OUT: '{{.OUT | default "out/open_pit.mine-map.json"}}'
+  RUST_ENV: 'export PATH="/opt/homebrew/opt/rustup/bin:$HOME/.cargo/bin:$PATH"'
+
+tasks:
+  default:
+    cmds:
+      - task --list
+    silent: true
+
+  install:
+    desc: Fetch Rust crate dependencies for mine_terrain
+    sources:
+      - Cargo.toml
+      - ../../Cargo.lock
+    cmds:
+      - '{{.RUST_ENV}} && cargo fetch'
+
+  build:
+    desc: Build the mine-terrain Rust binary
+    sources:
+      - Cargo.toml
+      - src/**/*.rs
+    cmds:
+      - '{{.RUST_ENV}} && cargo build --package mine_terrain'
+
+  test:
+    desc: Run the Rust unit and integration tests
+    cmds:
+      - '{{.RUST_ENV}} && cargo test --package mine_terrain -- {{.CLI_ARGS}}'
+
+  typecheck:
+    desc: Type-check the mine_terrain crate with cargo check
+    cmds:
+      - '{{.RUST_ENV}} && cargo check --package mine_terrain --all-targets'
+
+  format:
+    desc: Format the Rust code with rustfmt
+    cmds:
+      - '{{.RUST_ENV}} && cargo fmt --package mine_terrain'
+
+  check:
+    desc: Run cargo check, fmt check, clippy, tests, and build
+    cmds:
+      - '{{.RUST_ENV}} && cargo check --package mine_terrain --all-targets'
+      - '{{.RUST_ENV}} && cargo fmt --package mine_terrain -- --check'
+      - '{{.RUST_ENV}} && cargo clippy --package mine_terrain --all-targets -- -D warnings'
+      - task: test
+      - task: build
+
+  guardrails:
+    desc: Run Rust formatting and clippy guardrails
+    cmds:
+      - '{{.RUST_ENV}} && cargo fmt --package mine_terrain -- --check'
+      - '{{.RUST_ENV}} && cargo clippy --package mine_terrain --all-targets -- -D warnings'
+
+  map:
+    desc: Build the mine-map/1 artifact from the open-pit fixture (OUT=path to change the output file)
+    deps: [build]
+    cmds:
+      - mkdir -p "$(dirname '{{.OUT}}')"
+      - '{{.RUST_ENV}} && cargo run --quiet --package mine_terrain -- build {{.FIXTURE}} --out ''{{.OUT}}'''
+
+  clean:
+    desc: Delete generated mine maps, caches, and build artifacts
+    cmds:
+      - rm -rf out .task
+      - '{{.RUST_ENV}} && cargo clean --package mine_terrain'

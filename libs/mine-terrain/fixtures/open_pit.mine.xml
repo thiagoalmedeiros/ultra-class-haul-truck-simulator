@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mine name="Copper Ridge Open-Pit" grid_cell_m="150">
+  <dem>
+    <contour id="rim-1200" elevation_m="1200">
+      <pt x="0" y="0" />
+      <pt x="2200" y="0" />
+      <pt x="2200" y="1800" />
+      <pt x="0" y="1800" />
+    </contour>
+    <contour id="bench-1180" elevation_m="1180">
+      <pt x="250" y="250" />
+      <pt x="1950" y="250" />
+      <pt x="1950" y="1550" />
+      <pt x="250" y="1550" />
+    </contour>
+    <contour id="bench-1160" elevation_m="1160">
+      <pt x="500" y="450" />
+      <pt x="1700" y="450" />
+      <pt x="1700" y="1350" />
+      <pt x="500" y="1350" />
+    </contour>
+    <contour id="bench-1140" elevation_m="1140">
+      <pt x="750" y="650" />
+      <pt x="1450" y="650" />
+      <pt x="1450" y="1150" />
+      <pt x="750" y="1150" />
+    </contour>
+    <contour id="floor-1120" elevation_m="1120">
+      <pt x="920" y="800" />
+      <pt x="1280" y="800" />
+      <pt x="1280" y="1020" />
+      <pt x="920" y="1020" />
+    </contour>
+    <point x="1100" y="910" z="1120" />
+    <point x="100" y="900" z="1202" />
+    <point x="2100" y="900" z="1204" />
+  </dem>
+
+  <node id="crusher_north" x="1100" y="120" z="1200">
+    <tag k="facility" v="crusher_pocket" />
+    <tag k="right_of_way" v="bay_entry" />
+  </node>
+  <node id="rim_jct_north" x="1100" y="280" z="1200">
+    <tag k="right_of_way" v="haul_priority" />
+  </node>
+  <node id="rim_west_corner" x="320" y="280" z="1200" />
+  <node id="rim_east_corner" x="1880" y="280" z="1200" />
+  <node id="waste_dump_east" x="2080" y="560" z="1200">
+    <tag k="facility" v="waste_dump" />
+    <tag k="right_of_way" v="bay_entry" />
+  </node>
+
+  <node id="bench1_west_top" x="320" y="680" z="1180">
+    <tag k="right_of_way" v="yield_to_loaded" />
+  </node>
+  <node id="switchback_west" x="260" y="1060" z="1172">
+    <tag k="role" v="switchback" />
+    <tag k="right_of_way" v="yield_to_loaded" />
+  </node>
+  <node id="bench2_south_west" x="560" y="1320" z="1160">
+    <tag k="right_of_way" v="haul_priority" />
+  </node>
+  <node id="bench2_south_mid" x="1100" y="1340" z="1160">
+    <tag k="right_of_way" v="yield_to_loaded" />
+  </node>
+  <node id="bench2_south_east" x="1640" y="1320" z="1160">
+    <tag k="right_of_way" v="haul_priority" />
+  </node>
+  <node id="switchback_east" x="1880" y="960" z="1172">
+    <tag k="role" v="switchback" />
+    <tag k="right_of_way" v="yield_to_loaded" />
+  </node>
+  <node id="bench1_east_mid" x="1880" y="560" z="1184">
+    <tag k="right_of_way" v="yield_to_loaded" />
+  </node>
+
+  <node id="bench3_west" x="740" y="1020" z="1140">
+    <tag k="right_of_way" v="haul_priority" />
+  </node>
+  <node id="bench3_east" x="1460" y="1020" z="1140">
+    <tag k="right_of_way" v="haul_priority" />
+  </node>
+  <node id="floor_jct_center" x="1100" y="920" z="1120">
+    <tag k="right_of_way" v="four_way_stop" />
+  </node>
+  <node id="shovel_bay_west" x="920" y="880" z="1120">
+    <tag k="facility" v="shovel_bay" />
+    <tag k="right_of_way" v="bay_entry" />
+  </node>
+  <node id="shovel_bay_east" x="1280" y="880" z="1120">
+    <tag k="facility" v="shovel_bay" />
+    <tag k="right_of_way" v="bay_entry" />
+  </node>
+
+  <segment id="101" kind="dump_pocket" name="Primary Crusher Pocket">
+    <nd ref="rim_jct_north" />
+    <nd ref="crusher_north" />
+    <tag k="lanes" v="2" />
+    <tag k="width_m" v="52" />
+    <tag k="speed_limit_kmh" v="15" />
+    <tag k="berm_height_m" v="2.6" />
+    <tag k="bench_level" v="0" />
+  </segment>
+
+  <segment id="102" kind="bench_road" name="North Rim Haul Road West">
+    <nd ref="rim_jct_north" />
+    <nd ref="rim_west_corner" />
+    <tag k="lanes" v="2" />
+    <tag k="width_m" v="34" />
+    <tag k="speed_limit_kmh" v="50" />
+    <tag k="berm" v="yes" />
+    <tag k="berm_height_m" v="2.2" />
+    <tag k="bench_level" v="0" />
+  </segment>
+
+  <segment id="103" kind="bench_road" name="North Rim Haul Road East">
+    <nd ref="rim_jct_north" />
+    <nd ref="rim_east_corner" />
+    <tag k="lanes" v="2" />
+    <tag k="width_m" v="34" />
+    <tag k="speed_limit_kmh" v="50" />
+    <tag k="berm" v="yes" />
+    <tag k="berm_height_m" v="2.2" />
+    <tag k="bench_level" v="0" />
+  </segment>
+
+  <segment id="104" kind="haul_ramp" name="West Wall Main Ramp Upper">
+    <nd ref="rim_west_corner" />
+    <nd ref="bench1_west_top" />
+    <tag k="lanes" v="2" />
+    <tag k="width_m" v="36" />
+    <tag k="speed_limit_kmh" v="38" />
+    <tag k="berm" v="yes" />
+    <tag k="berm_height_m" v="2.4" />
+    <tag k="superelevation_pct" v="3.0" />
+    <tag k="bench_level" v="1" />
+  </segment>
+
+  <segment id="105" kind="switchback" name="West Wall Switchback">
+    <nd ref="bench1_west_top" />
+    <nd ref="switchback_west" />
+    <nd ref="bench2_south_west" />
+    <tag k="lanes" v="2" />
+    <tag k="width_m" v="44" />
+    <tag k="speed_limit_kmh" v="20" />
+    <tag k="berm" v="yes" />
+    <tag k="berm_height_m" v="2.5" />
+    <tag k="superelevation_pct" v="4.0" />
+    <tag k="bench_level" v="2" />
+  </segment>
+
+  <segment id="106" kind="bench_road" name="South Bench 1160 Haul Corridor">
+    <nd ref="bench2_south_west" />
+    <nd ref="bench2_south_mid" />
+    <nd ref="bench2_south_east" />
+    <tag k="lanes" v="2" />
+    <tag k="width_m" v="32" />
+    <tag k="speed_limit_kmh" v="45" />
+    <tag k="berm" v="yes" />
+    <tag k="berm_height_m" v="2.2" />
+    <tag k="bench_level" v="2" />
+  </segment>
+
+  <segment id="107" kind="switchback" name="East Wall Switchback">
+    <nd ref="bench2_south_east" />
+    <nd ref="switchback_east" />
+    <nd ref="bench1_east_mid" />
+    <tag k="lanes" v="2" />
+    <tag k="width_m" v="44" />
+    <tag k="speed_limit_kmh" v="20" />
+    <tag k="berm" v="yes" />
+    <tag k="berm_height_m" v="2.5" />
+    <tag k="superelevation_pct" v="4.0" />
+    <tag k="bench_level" v="1" />
+  </segment>
+
+  <segment id="108" kind="haul_ramp" name="East Wall Return Ramp Upper">
+    <nd ref="bench1_east_mid" />
+    <nd ref="rim_east_corner" />
+    <tag k="lanes" v="2" />
+    <tag k="width_m" v="36" />
+    <tag k="speed_limit_kmh" v="38" />
+    <tag k="berm" v="yes" />
+    <tag k="berm_height_m" v="2.4" />
+    <tag k="superelevation_pct" v="3.0" />
+    <tag k="bench_level" v="0" />
+  </segment>
+
+  <segment id="109" kind="dump_pocket" name="East Waste Dump Approach">
+    <nd ref="bench1_east_mid" />
+    <nd ref="waste_dump_east" />
+    <tag k="lanes" v="2" />
+    <tag k="width_m" v="46" />
+    <tag k="speed_limit_kmh" v="18" />
+    <tag k="berm_height_m" v="2.6" />
+    <tag k="bench_level" v="0" />
+  </segment>
+
+  <segment id="110" kind="haul_ramp" name="Lower Pit West Ramp">
+    <nd ref="bench2_south_west" />
+    <nd ref="bench3_west" />
+    <nd ref="floor_jct_center" />
+    <tag k="lanes" v="2" />
+    <tag k="width_m" v="34" />
+    <tag k="speed_limit_kmh" v="32" />
+    <tag k="berm" v="yes" />
+    <tag k="berm_height_m" v="2.3" />
+    <tag k="bench_level" v="3" />
+  </segment>
+
+  <segment id="111" kind="haul_ramp" name="Lower Pit East Ramp">
+    <nd ref="bench2_south_east" />
+    <nd ref="bench3_east" />
+    <nd ref="floor_jct_center" />
+    <tag k="lanes" v="2" />
+    <tag k="width_m" v="34" />
+    <tag k="speed_limit_kmh" v="32" />
+    <tag k="berm" v="yes" />
+    <tag k="berm_height_m" v="2.3" />
+    <tag k="bench_level" v="3" />
+  </segment>
+
+  <segment id="112" kind="loading_bay" name="West Shovel Loading Bay">
+    <nd ref="floor_jct_center" />
+    <nd ref="shovel_bay_west" />
+    <tag k="lanes" v="2" />
+    <tag k="width_m" v="50" />
+    <tag k="speed_limit_kmh" v="15" />
+    <tag k="berm_height_m" v="2.4" />
+    <tag k="bench_level" v="4" />
+  </segment>
+
+  <segment id="113" kind="loading_bay" name="East Shovel Loading Bay">
+    <nd ref="floor_jct_center" />
+    <nd ref="shovel_bay_east" />
+    <tag k="lanes" v="2" />
+    <tag k="width_m" v="50" />
+    <tag k="speed_limit_kmh" v="15" />
+    <tag k="berm_height_m" v="2.4" />
+    <tag k="bench_level" v="4" />
+  </segment>
+</mine>

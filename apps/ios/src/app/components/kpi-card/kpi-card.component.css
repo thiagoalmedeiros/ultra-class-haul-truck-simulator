@@ -1,0 +1,31 @@
+.kpi {
+  padding: 18px 20px;
+  border-radius: var(--hts-radius-md);
+  background: var(--hts-surface);
+  border: 1px solid var(--hts-line);
+  box-shadow: var(--hts-shadow-sm);
+}
+
+.label {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--hts-muted);
+}
+
+.value {
+  margin: 8px 0 0;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--hts-ink-strong);
+  font-variant-numeric: tabular-nums;
+}
+
+.detail {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--hts-muted);
+}

@@ -1,0 +1,78 @@
+version: '3'
+
+vars:
+  GRAPH: '{{.GRAPH | default "fixtures/open_pit.mine-map.json"}}'
+  HOST: '{{.HOST | default "127.0.0.1"}}'
+  PORT: '{{.PORT | default "8080"}}'
+  RUST_ENV: 'export PATH="/opt/homebrew/opt/rustup/bin:$HOME/.cargo/bin:$PATH"'
+
+tasks:
+  default:
+    cmds:
+      - task --list
+    silent: true
+
+  install:
+    desc: Fetch Rust crate dependencies for sim
+    sources:
+      - Cargo.toml
+      - ../../Cargo.lock
+    cmds:
+      - '{{.RUST_ENV}} && cargo fetch'
+
+  build:
+    desc: Build the sim Rust binary
+    sources:
+      - Cargo.toml
+      - src/**/*.rs
+      - ../../libs/mine-terrain/src/**/*.rs
+    cmds:
+      - '{{.RUST_ENV}} && cargo build --package sim'
+
+  test:
+    desc: Run the Rust unit and integration tests
+    cmds:
+      - '{{.RUST_ENV}} && cargo test --package sim -- {{.CLI_ARGS}}'
+
+  typecheck:
+    desc: Type-check the sim crate with cargo check
+    cmds:
+      - '{{.RUST_ENV}} && cargo check --package sim --all-targets'
+
+  format:
+    desc: Format the Rust code with rustfmt
+    cmds:
+      - '{{.RUST_ENV}} && cargo fmt --package sim'
+
+  check:
+    desc: Run cargo check, fmt check, clippy, tests, and build
+    cmds:
+      - '{{.RUST_ENV}} && cargo check --package sim --all-targets'
+      - '{{.RUST_ENV}} && cargo fmt --package sim -- --check'
+      - '{{.RUST_ENV}} && cargo clippy --package sim --all-targets -- -D warnings'
+      - task: test
+      - task: build
+
+  guardrails:
+    desc: Run Rust formatting and clippy guardrails
+    cmds:
+      - '{{.RUST_ENV}} && cargo fmt --package sim -- --check'
+      - '{{.RUST_ENV}} && cargo clippy --package sim --all-targets -- -D warnings'
+
+  demo:
+    desc: Run the simulation at http://localhost:8080 (GRAPH=, STATIC=, PORT=, HOST= to change; extra flags after --)
+    deps: [build]
+    cmds:
+      - '{{.RUST_ENV}} && cargo run --quiet --package sim -- demo --graph "{{.GRAPH}}" {{if .STATIC}}--static "{{.STATIC}}"{{end}} --host {{.HOST}} --port {{.PORT}} {{.CLI_ARGS}}'
+
+  demo:headless:
+    desc: Run 600 ticks (one simulated minute) without a server and print the totals
+    deps: [build]
+    cmds:
+      - '{{.RUST_ENV}} && cargo run --quiet --package sim -- demo --graph "{{.GRAPH}}" --headless --ticks 600 {{.CLI_ARGS}}'
+
+  clean:
+    desc: Delete caches and build artifacts
+    cmds:
+      - rm -rf .task
+      - '{{.RUST_ENV}} && cargo clean --package sim'

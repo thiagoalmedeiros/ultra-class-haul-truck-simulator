@@ -1,0 +1,62 @@
+.card {
+  padding: 18px 20px;
+  border-radius: var(--hts-radius-md);
+  background: var(--hts-surface);
+  border: 1px solid var(--hts-line);
+  box-shadow: var(--hts-shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+h3 {
+  margin: 0;
+  font-size: 16px;
+  color: var(--hts-ink-strong);
+}
+
+.pill {
+  padding: 3px 10px;
+  border-radius: var(--hts-radius-pill);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  flex-shrink: 0;
+}
+
+.pill.live {
+  background: var(--hts-ok-soft);
+  color: var(--hts-ok);
+}
+
+.pill.in-progress {
+  background: var(--hts-warn-soft);
+  color: var(--hts-warn);
+}
+
+.pill.planned {
+  background: var(--hts-info-soft);
+  color: var(--hts-info);
+}
+
+.summary {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--hts-ink);
+}
+
+.milestones {
+  margin: auto 0 0;
+  font-family: var(--hts-font-mono);
+  font-size: 12px;
+  color: var(--hts-muted);
+}

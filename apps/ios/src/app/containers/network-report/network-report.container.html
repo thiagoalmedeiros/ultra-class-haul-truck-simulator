@@ -1,0 +1,18 @@
+<div class="stack">
+  <section class="kpis" aria-label="Haul-road graph totals">
+    <hts-kpi-card label="Graph nodes" [value]="nodeCount()" detail="3D meter coordinates" />
+    <hts-kpi-card label="Network edges" [value]="edgeCount()" detail="Ramps, benches, berms" />
+    <hts-kpi-card label="Switchbacks" [value]="switchbackCount()" detail="Hairpin turn points" />
+    <hts-kpi-card label="Bays &amp; pockets" [value]="bayCount()" detail="Shovels &amp; crusher" />
+  </section>
+
+  <section class="panel">
+    <h2>Layers &amp; grades</h2>
+    <hts-layer-table [edges]="api.map()?.edges ?? []" />
+  </section>
+
+  <section class="panel">
+    <h2>Intersections, switchbacks &amp; bays</h2>
+    <hts-node-table [nodes]="api.map()?.nodes ?? []" />
+  </section>
+</div>

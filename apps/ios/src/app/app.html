@@ -1,0 +1,41 @@
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <span class="beacon beacon-top"></span>
+        <span class="beacon beacon-mid"></span>
+        <span class="beacon beacon-low"></span>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">Haul Truck Sim</span>
+        <span class="brand-sub">Instructor Operating Station</span>
+      </span>
+    </div>
+    <nav aria-label="Main">
+      @for (item of nav; track item.path) {
+        <a
+          [routerLink]="item.path"
+          routerLinkActive="active"
+          [routerLinkActiveOptions]="{ exact: item.exact }"
+          >{{ item.label }}</a
+        >
+      }
+    </nav>
+    <p class="sidebar-foot">
+      Deterministic 10 Hz pit telemetry lives in memory and resets when the service restarts.
+    </p>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <div>
+        <h1>{{ page().heading }}</h1>
+        <p class="subtitle">{{ page().subtitle }}</p>
+      </div>
+      <hts-status-badge [status]="api.status()" />
+    </header>
+    <main class="content">
+      <router-outlet />
+    </main>
+  </div>
+</div>

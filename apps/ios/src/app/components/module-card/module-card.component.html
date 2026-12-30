@@ -1,0 +1,8 @@
+<article class="card">
+  <div class="head">
+    <h3>{{ module().name }}</h3>
+    <span class="pill" [class]="module().status">{{ module().status }}</span>
+  </div>
+  <p class="summary">{{ module().summary }}</p>
+  <p class="milestones">{{ module().milestones.join(' · ') }}</p>
+</article>

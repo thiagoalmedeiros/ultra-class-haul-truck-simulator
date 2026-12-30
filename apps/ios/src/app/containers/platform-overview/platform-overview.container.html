@@ -1,0 +1,12 @@
+<div class="stack">
+  @for (group of groups(); track group.id) {
+    <section class="group">
+      <h2>{{ group.label }}</h2>
+      <div class="grid">
+        @for (item of group.modules; track item.id) {
+          <hts-module-card [module]="item" />
+        }
+      </div>
+    </section>
+  }
+</div>

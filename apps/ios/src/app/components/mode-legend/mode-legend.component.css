@@ -1,0 +1,52 @@
+.legend {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: var(--hts-radius-sm);
+  background: var(--hts-canvas);
+  font-size: 13px;
+}
+
+.swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: var(--hts-radius-pill);
+  flex-shrink: 0;
+}
+
+.swatch.haul-truck {
+  background: var(--hts-mode-haul-truck);
+}
+
+.swatch.light-vehicle {
+  background: var(--hts-mode-light-vehicle);
+}
+
+.swatch.grader {
+  background: var(--hts-mode-grader);
+}
+
+.swatch.water-truck {
+  background: var(--hts-mode-water-truck);
+}
+
+.name {
+  font-weight: 600;
+  color: var(--hts-ink-strong);
+}
+
+.metric {
+  margin-left: auto;
+  color: var(--hts-muted);
+  font-variant-numeric: tabular-nums;
+}

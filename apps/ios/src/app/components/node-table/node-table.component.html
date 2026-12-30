@@ -1,0 +1,24 @@
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Node</th>
+        <th scope="col">Role</th>
+        <th scope="col">Right-of-way</th>
+        <th scope="col">Elevation</th>
+        <th scope="col">X, Y (m)</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (row of rows(); track row.id) {
+        <tr>
+          <td class="mono">{{ row.id }}</td>
+          <td>{{ row.role }}</td>
+          <td>{{ row.rightOfWay }}</td>
+          <td class="num">{{ row.elevationM }} m</td>
+          <td class="num mono">{{ row.coords }}</td>
+        </tr>
+      }
+    </tbody>
+  </table>
+</div>

@@ -1,0 +1,9 @@
+<ul class="legend">
+  @for (row of rows(); track row.mode) {
+    <li>
+      <span class="swatch" [class]="row.cssClass" aria-hidden="true"></span>
+      <span class="name">{{ row.label }}</span>
+      <span class="metric">{{ row.active }} active · {{ row.cycles }} cycles</span>
+    </li>
+  }
+</ul>

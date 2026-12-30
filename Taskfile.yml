@@ -1,0 +1,88 @@
+version: '3'
+
+includes:
+  guardrails:
+    taskfile: ./libs/guardrails/Taskfile.yml
+    dir: ./libs/guardrails
+  mine-terrain:
+    taskfile: ./libs/mine-terrain/Taskfile.yml
+    dir: ./libs/mine-terrain
+  sim:
+    taskfile: ./services/sim/Taskfile.yml
+    dir: ./services/sim
+  ios:
+    taskfile: ./apps/ios/Taskfile.yml
+    dir: ./apps/ios
+  infra:
+    taskfile: ./infra/Taskfile.yml
+    dir: ./infra
+
+tasks:
+  default:
+    cmds:
+      - task --list
+    silent: true
+
+  demo:
+    desc: Build the mine map and the IOS console, then run the simulation at http://localhost:8080
+    cmds:
+      - task: mine-terrain:map
+      - task: ios:build
+      - task: sim:demo
+        vars:
+          GRAPH: '{{.ROOT_DIR}}/libs/mine-terrain/out/open_pit.mine-map.json'
+          STATIC: '{{.ROOT_DIR}}/apps/ios/dist/ios/browser'
+
+  check:
+    desc: Run every part's check
+    cmds:
+      - task: guardrails:check
+      - task: mine-terrain:check
+      - task: sim:check
+      - task: ios:check
+      - task: infra:check
+
+  test:
+    desc: Run every part's unit tests
+    cmds:
+      - task: guardrails:build
+      - task: guardrails:test
+      - task: mine-terrain:build
+      - task: mine-terrain:test
+      - task: sim:test
+      - task: ios:test
+
+  sample:
+    desc: Refresh the sim's bundled sample mine map from the mine-terrain fixture
+    cmds:
+      - task: mine-terrain:map
+        vars:
+          OUT: '{{.ROOT_DIR}}/services/sim/fixtures/open_pit.mine-map.json'
+
+  clean:
+    desc: Clean every part (node_modules, build output, caches)
+    cmds:
+      - task: guardrails:clean
+      - task: mine-terrain:clean
+      - task: sim:clean
+      - task: ios:clean
+      - task: infra:clean
+
+  guardrails:
+    desc: Run every part's guardrails and root alignment checks
+    cmds:
+      - task: guardrails:build
+      - task: guardrails:guardrails
+      - task: mine-terrain:guardrails
+      - task: sim:guardrails
+      - task: ios:guardrails
+      - task: infra:check
+
+  dod:
+    desc: Run the Definition of Done (verify plans/ removed, clean, guardrails, check, test)
+    cmds:
+      - node scripts/check-plans-removed.mjs
+      - task: clean
+      - task: guardrails
+      - task: check
+      - task: test

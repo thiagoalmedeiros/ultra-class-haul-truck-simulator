@@ -1,0 +1,10 @@
+**/node_modules
+**/dist
+**/out
+**/coverage
+**/target
+**/.angular
+**/.task
+**/.DS_Store
+**/*.log
+.git

@@ -1,0 +1,38 @@
+<div class="stack">
+  <hts-hero-banner
+    eyebrow="Instructor Operating Station · Live Pit"
+    [title]="pitTitle()"
+    subtitle="Real-time 10 Hz deterministic haul-road simulation over 3D pit elevation contours, benches, switchbacks, and shovel-to-crusher haul cycles."
+  />
+
+  <section class="kpis" aria-label="Simulation metrics">
+    <hts-kpi-card
+      label="Simulated time"
+      [value]="simTimeLabel()"
+      [detail]="'Tick ' + (api.summary()?.tick ?? 0)"
+    />
+    <hts-kpi-card
+      label="Active fleet"
+      [value]="fleetTotal()"
+      detail="Haul trucks, light vehicles, graders, water trucks"
+    />
+    <hts-kpi-card
+      label="Pit elevation"
+      [value]="elevationRange()"
+      [detail]="(api.summary()?.intersections ?? 0) + ' right-of-way junctions'"
+    />
+    <hts-kpi-card
+      label="Telemetry frames"
+      [value]="frameCount()"
+      detail="Logged in-memory SQLite"
+    />
+  </section>
+
+  <section class="panel map-panel">
+    <hts-pit-canvas [map]="api.map()" [units]="api.state()?.units ?? []" />
+    <hts-mode-legend
+      [units]="api.summary()?.units ?? null"
+      [cycles]="api.summary()?.cycles ?? null"
+    />
+  </section>
+</div>
